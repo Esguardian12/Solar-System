@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <div class="space">
+        <div class="sun"></div>
+
+        <div class="orbit mercury">
+        <div class="planet mercury" data-name="Mercury"></div>
+        <span class="label">Mercury</span>
+        </div>
+
+        <div class="orbit venus">
+        <div class="planet venus" data-name="Venus"></div>
+        <span class="label">Venus</span>
+        </div>
+
+        <div class="orbit earth">
+        <div class="planet earth" data-name="Earth"></div>
+        <span class="label">Earth</span>
+        </div>
+
+        <div class="orbit mars">
+        <div class="planet mars" data-name="Mars"></div>
+        <span class="label">Mars</span>
+        </div>
+
+        <div class="orbit jupiter">
+        <div class="planet jupiter" data-name="Jupiter"></div>
+        <span class="label">Jupiter</span>
+        </div>
+
+        <div class="orbit saturn">
+        <div class="planet saturn" data-name="Saturn"></div>
+        <span class="label">Saturn</span>
+        </div>
+
+        <div class="orbit uranus">
+        <div class="planet uranus" data-name="Uranus"></div>
+        <span class="label">Uranus</span>
+        </div>
+
+        <div class="orbit neptune">
+        <div class="planet neptune" data-name="Neptune"></div>
+        <span class="label">Neptune</span>
+        </div>
+    </div>
+
+    <div class="info-card" id="infoCard">
+        <span id="closeCard">X</span>
+        <h2 id="planetName"></h2>
+        <p id="planetInfo"></p>
+    </div>
+
+    <script src="index.js"></script>
+
+    </body>
+</html>
